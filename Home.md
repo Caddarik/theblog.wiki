@@ -1,9 +1,9 @@
 # TheBlog documentation
 
-theblog is a sample REST API that performed CRUD operation on Data stored in a relational database
+theblog is a sample REST API that performed CRUD operation on Data stored in a relational database.
 
 ## Java and IDE
-For this project I use Java 8 and NetBeans 8.2
+For this project I use Java 8 and NetBeans 8.2 IDE.
 
 ## Server
 This API run on [WildFly](http://wildfly.org/) 11, a JavaEE 7 Application Server.
@@ -24,8 +24,8 @@ The scripts to create the database is in  [scripts.sql](https://github.com/Cadda
 
 ## Model
 The Data are modelized in Java in the package [model](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/model).
-The entities extends [Entity](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Entity.java).
-The entities are annotated with JAXB annotation `@XmlRootElement` for XML and JSON binding : [User](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java) and [Post](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java).
+The entities extends [Entity.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Entity.java).
+The entities are annotated with JAXB annotation `@XmlRootElement` for XML and JSON binding : [User.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java) and [Post.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java).
 
 ## DAO
 To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose [jOOQ](https://www.jooq.org/) Framework to develop the DAO (Data Access Object).
@@ -34,9 +34,9 @@ The DAO are in the package [dao](https://github.com/Caddarik/theblog/tree/master
 jOOQ generated code is in [dao/jooq](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao/jooq).
 
 For the DAO there is : 
-- A [DAO](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/DAO.java) interface to define the methods
-- An [AbstractDAO](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/AbstractDAO.java) for code factorisation
-- [PostDAO](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/PostDAO.java) and [UserDAO](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/UserDAO.java)
+- A [DAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/DAO.java) interface to define the methods
+- An [AbstractDAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/AbstractDAO.java) for code factorisation
+- [PostDAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/PostDAO.java) and [UserDAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/UserDAO.java)
 - There are mappers to map the entities with the corresponding jOOQ Record : [PostMapper](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/mapper/PostMapper.java) and [UserMapper](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/mapper/UserMapper.java) 
 
 
