@@ -2,8 +2,10 @@
 
 theblog is a sample REST API that performed CRUD operation on Data stored in a relational database.
 
-## Java and IDE
+## Java and the Development environment
 For this project I use Java 8 and NetBeans 8.2 IDE.
+The project is a NetBeans Maven Web Application, using Maven embeded in NetBeans. The configuration file of NetBeans is [nb-configuration.xml](https://github.com/Caddarik/theblog/blob/master/nb-configuration.xml) and Maven is configured with the [pom.xml](https://github.com/Caddarik/theblog/blob/master/pom.xml).
+
 
 ## Server
 This API run on [WildFly](http://wildfly.org/) 11, a JavaEE 7 Application Server.
