@@ -9,7 +9,7 @@ The Web Services are implemented by using Jax-RS/RESTEasy technologie
 ## Logging
 I use SLF4J and Logback.
 I use the Lombok toolbox so I can use `@Slf4j` annotation on classes for facilitate the logging.
-the configuration file of logback is [here](https://github.com/Caddarik/theblog/blob/master/src/main/resources/logback.xml). This file difine a conditional processing to adjust the logging level (TRACE/DEBUG/INFO/WARN/ERROR/FATAL) according to a variable named ProjectStage (Development, UnitTest , SystemTest or Production) so the level of logging adjust automatically.
+the configuration file of logback is [here](https://github.com/Caddarik/theblog/blob/master/src/main/resources/logback.xml). This file define a conditional processing to adjust the logging level (TRACE/DEBUG/INFO/WARN/ERROR/FATAL) according to a variable named ProjectStage (Development, UnitTest , SystemTest or Production) so the level of logging adjust automatically.
 
 ## Database
 The Data are store in a SQLite 3 database as required by the exercie.
