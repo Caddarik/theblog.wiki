@@ -1,9 +1,10 @@
 theblog is a sample REST API that performed CRUD operation on Data stored in a relational database
 
-This API run on WildFly 11 JavaEE 7 Application Server.
+This API run on WildFly 11, a JavaEE 7 Application Server.
 
 The Web Services are implemented by using Jax-RS/RESTEasy technologie
 
+# The database
 The Data are store in a SQLite 3 database as required by the exercie
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql)
 
