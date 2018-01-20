@@ -7,13 +7,17 @@ The Web Services are implemented by using Jax-RS/RESTEasy technologie
 The Data are store in a SQLite 3 database as required by the exercie
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql)
 
+
 The Data are modelized in Java in the package [model](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/model).
 The entities extends [Entity](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Entity.java)
 The entities are annotated with JAXB annotation @XmlRootElement for XML and JSON binding : 
 - [User](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java)
 - [Post](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java)
 
-To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose jOOQ Framework to develop the DAO (Data Access Object). jOOQ generate code in [dao/jooq](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao/jooq).
+
+To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose jOOQ Framework to develop the DAO (Data Access Object).
+The DAO are in the package [dao](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao)
+jOOQ generate code in [dao/jooq](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao/jooq).
 For the DAO there is : 
 - A [DAO](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/DAO.java) interface to define the methods
 - An [AbstractDAO](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/AbstractDAO.java) for code factorisation
