@@ -41,7 +41,23 @@ For the DAO there is :
 - [PostDAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/PostDAO.java) and [UserDAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/UserDAO.java)
 - There are mappers to map the entities with the corresponding jOOQ Record : [PostMapper](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/mapper/PostMapper.java) and [UserMapper](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/mapper/UserMapper.java) 
 
+For searching into the DB I use a good old SQL query but it could be anhanced by using a search engine such as [ElasticSearch](https://www.elastic.co/fr/products/elasticsearch).
 
+## Security
+
+TODO
+
+## Services
+The REST web services are developed using Jax-RS with RESTEasy.
+They are located in the [service](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service) package.
+
+The configuration file of the services is [ApplicationConfig.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/ApplicationConfig.java).
+
+TODO
+
+## Exception
+
+TODO
 
 
 
