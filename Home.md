@@ -2,9 +2,16 @@
 
 theblog is a sample REST API that performed CRUD operation on Data stored in a relational database
 
-This API run on [WildFly](http://wildfly.org/) 11, a JavaEE 7 Application Server.
+## Java and IDE
+For this project I use Java 8 and NetBeans 8.2
 
-The Web Services are implemented by using Jax-RS/RESTEasy technologie
+## Server
+This API run on [WildFly](http://wildfly.org/) 11, a JavaEE 7 Application Server.
+The configuraions files of the server are in [WEB-INF](https://github.com/Caddarik/theblog/tree/master/src/main/webapp/WEB-INF):
+- [jboss-deployment-structure.xml](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/jboss-deployment-structure.xml) : exclude the WildFly logging module of the deployements because both the application and the server are using SLF4J wich could leads to problems
+- [jboss-web.xml](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/jboss-web.xml) and [web.xml
+](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/web.xml) define the context root and a JNDI resource ProjectStage
+
 
 ## Logging
 I use [SLF4J](https://www.slf4j.org/) and [Logback](https://logback.qos.ch/).
