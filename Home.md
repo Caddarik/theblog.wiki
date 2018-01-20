@@ -16,7 +16,7 @@ The configuraions files of the server are in [WEB-INF](https://github.com/Caddar
 ## Logging
 I use [SLF4J](https://www.slf4j.org/) and [Logback](https://logback.qos.ch/).
 I use the Lombok toolbox so I can use `@Slf4j` annotation on classes for facilitate the logging.
-the configuration file of logback is [here](https://github.com/Caddarik/theblog/blob/master/src/main/resources/logback.xml). This file define a conditional processing to adjust the logging level (TRACE/DEBUG/INFO/WARN/ERROR/FATAL) according to a variable named ProjectStage (Development, UnitTest , SystemTest or Production) so the level of logging adjust automatically.
+the configuration file of logback in [logback.xml](https://github.com/Caddarik/theblog/blob/master/src/main/resources/logback.xml). This file define a conditional processing to adjust the logging level (TRACE/DEBUG/INFO/WARN/ERROR/FATAL) according to a variable named ProjectStage (Development, UnitTest , SystemTest or Production) so the level of logging adjust automatically.
 
 ## Database
 The Data are store in a [SQLite](https://sqlite.org/) 3 database as required by the exercie.
