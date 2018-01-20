@@ -2,17 +2,17 @@
 
 theblog is a sample REST API that performed CRUD operation on Data stored in a relational database
 
-This API run on WildFly 11, a JavaEE 7 Application Server.
+This API run on [WildFly](http://wildfly.org/) 11, a JavaEE 7 Application Server.
 
 The Web Services are implemented by using Jax-RS/RESTEasy technologie
 
 ## Logging
-I use SLF4J and Logback.
+I use [SLF4J](https://www.slf4j.org/) and [Logback](https://logback.qos.ch/).
 I use the Lombok toolbox so I can use `@Slf4j` annotation on classes for facilitate the logging.
 the configuration file of logback is [here](https://github.com/Caddarik/theblog/blob/master/src/main/resources/logback.xml). This file define a conditional processing to adjust the logging level (TRACE/DEBUG/INFO/WARN/ERROR/FATAL) according to a variable named ProjectStage (Development, UnitTest , SystemTest or Production) so the level of logging adjust automatically.
 
 ## Database
-The Data are store in a SQLite 3 database as required by the exercie.
+The Data are store in a [SQLite](https://sqlite.org/) 3 database as required by the exercie.
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
 
 ## Model
@@ -21,10 +21,10 @@ The entities extends [Entity](https://github.com/Caddarik/theblog/blob/master/sr
 The entities are annotated with JAXB annotation `@XmlRootElement` for XML and JSON binding : [User](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java) and [Post](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java).
 
 ## DAO
-To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose jOOQ Framework to develop the DAO (Data Access Object).
+To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose [jOOQ](https://www.jooq.org/) Framework to develop the DAO (Data Access Object).
 The DAO are in the package [dao](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao).
 
-jOOQ generate code in [dao/jooq](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao/jooq).
+jOOQ generated code is in [dao/jooq](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao/jooq).
 
 For the DAO there is : 
 - A [DAO](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/DAO.java) interface to define the methods
