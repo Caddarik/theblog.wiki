@@ -1,21 +1,23 @@
+# TheBlog documentation
+
 theblog is a sample REST API that performed CRUD operation on Data stored in a relational database
 
 This API run on WildFly 11, a JavaEE 7 Application Server.
 
 The Web Services are implemented by using Jax-RS/RESTEasy technologie
 
-# The database
+## The database
 The Data are store in a SQLite 3 database as required by the exercie
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql)
 
-
+## The model
 The Data are modelized in Java in the package [model](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/model).
 The entities extends [Entity](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Entity.java)
 The entities are annotated with JAXB annotation @XmlRootElement for XML and JSON binding : 
 - [User](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java)
 - [Post](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java)
 
-
+## The DAO
 To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose jOOQ Framework to develop the DAO (Data Access Object).
 The DAO are in the package [dao](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao)
 jOOQ generate code in [dao/jooq](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao/jooq).
