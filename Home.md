@@ -16,7 +16,7 @@ The configuraions files of the server are in [WEB-INF](https://github.com/Caddar
 
 
 ## Logging
-I use [SLF4J](https://www.slf4j.org/) and [Logback](https://logback.qos.ch/).
+I use [SLF4J](https://www.slf4j.org/) / [Logback](https://logback.qos.ch/).
 I use the Lombok toolbox so I can use `@Slf4j` annotation on classes for facilitate the logging.
 the configuration file of logback in [logback.xml](https://github.com/Caddarik/theblog/blob/master/src/main/resources/logback.xml). This file define a conditional processing to adjust the logging level (TRACE/DEBUG/INFO/WARN/ERROR/FATAL) according to a variable named ProjectStage (Development, UnitTest , SystemTest or Production) so the level of logging adjust automatically.
 
@@ -28,6 +28,10 @@ The scripts to create the database is in  [scripts.sql](https://github.com/Cadda
 The Data are modelized in Java in the package [model](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/model).
 The entities extends [Entity.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Entity.java).
 The entities are annotated with JAXB annotation `@XmlRootElement` for XML and JSON binding : [User.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java) and [Post.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java).
+
+## Validation
+The validation is performed by [Bean Validation](https://docs.oracle.com/javaee/7/tutorial/bean-validation001.htm) / [Hibernate Validator](https://docs.jboss.org/hibernate/validator/5.3/reference/en-US/html_single/).
+Class variables are annotated with BeanVal like `@NotNull` or `@Size` but the method of the EJB (DAO, security or service) are also annotated to ensure the validation at each step. In a EJB method, a User or a Post could be annotated with `@Valid` so the whole object is validate.
 
 ## DAO
 To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose [jOOQ](https://www.jooq.org/) Framework to develop the DAO (Data Access Object).
