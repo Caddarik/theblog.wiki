@@ -72,7 +72,7 @@ The configuration file of the services is [ApplicationConfig.java](https://githu
 Services are EJB annotated with `@Stateless` plus to be REST service the must be annotated with `@Path`. All services are implemented in public method annotated with : 
 - `@GET`, `@PUT`, `@DELETE` or `@GET` do define the HTTP verb to use
 - an obtional `@Path` to precise the path and define `@PathParam` when needed
-` @Consumes` and/or `@Produces` to define wich format will be use for the exchange. Here I choose to exchange with XML only.
+- ` @Consumes` and/or `@Produces` to define wich format will be use for the exchange data. Here I choose to exchange with XML only.
 
 The login en encrypted password are passed in `@HeaderParam`.
 
