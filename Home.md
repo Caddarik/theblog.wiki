@@ -76,8 +76,15 @@ The login service is in the [SecurityService.java](https://github.com/Caddarik/t
 All CRUD service on User and Post are respectively in [UserService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/UserService.java) and [PostService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/PostService.java).
 
 ## Exception
+The application Exception are in the [service/exeption](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption) package.
 
-TODO
+All custom Exception extends (TheBlogException.java)[https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/TheBlogException.java]. This class defines a `Status status` wich correscpond to a HTTP Status code and an `String errorCode`.
+
+Jax-RS need Exception mapper located in the [service/exeption/mapper](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper) package. To map Exception in Response.
+I define two mapper : 
+- [TheBlogExceptionMapper.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper/TheBlogExceptionMapper.java) that will map the custom Exception extending TheBlogExceptionMapper using the `status` and the `errorCode`
+- [ThrowableExceptionMapper.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper/ThrowableExceptionMapper.java) That will map all other exceptions.
+
 
 ## Tests
 
