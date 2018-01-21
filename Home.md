@@ -84,6 +84,9 @@ The login service is in the [SecurityService.java](https://github.com/Caddarik/t
 
 All CRUD service on User and Post are respectively in [UserService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/UserService.java) and [PostService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/PostService.java).
 
+## Cache
+To implement the cache, I use the 
+
 ## Exception
 The application Exception are in the [service/exeption](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption) package.
 
