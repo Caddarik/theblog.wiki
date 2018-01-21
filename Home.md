@@ -52,6 +52,7 @@ For the DAO there is:
 - [PostDAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/PostDAO.java) and [UserDAO.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/UserDAO.java)
 - There are mappers to map the entities with the corresponding jOOQ Record : [PostMapper.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/mapper/PostMapper.java) and [UserMapper.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/mapper/UserMapper.java) 
 - [DateConverter.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/dao/converter/DateConverter.java) for mapping `java.util.Date` in String because [SQLite store Date in text](http://www.sqlitetutorial.net/sqlite-date/)
+
 For searching into the DB I use a good old SQL query but it could be enhanced by using a search engine such as [ElasticSearch](https://www.elastic.co/fr/products/elasticsearch).
 
 To be able to use JPA/Hibernate to stick with the JavaEE stack, I could change the DB to MySQL, MariaDB or PostgreSQL. If an embedded DB is needed: Apache Derby or H2. As the application deal with XML documents and could easily deal with JSON documents I can use a document DB such as MongoDB (that is also supported by Hibernate).
