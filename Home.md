@@ -27,7 +27,7 @@ The scripts to create the database is in  [scripts.sql](https://github.com/Cadda
 ## Model
 The Data are modelized in Java in the package [model](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/model).
 The entities extends [Entity.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Entity.java).
-The entities are annotated with JAXB annotation `@XmlRootElement` for XML and JSON binding : [User.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java) and [Post.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java).
+The entities are annotated with [JAXB](https://docs.oracle.com/javase/tutorial/jaxb/intro/index.html) annotation `@XmlRootElement` for XML and JSON binding : [User.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/User.java) and [Post.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/model/Post.java).
 
 ## Validation
 The validation is performed by [Bean Validation](https://docs.oracle.com/javaee/7/tutorial/bean-validation001.htm) / [Hibernate Validator](https://docs.jboss.org/hibernate/validator/5.3/reference/en-US/html_single/).
@@ -58,9 +58,9 @@ For more security :
 - Use a standard authorization framework like OAuth 2 that Resteasy implements with [Resteasy Skeleton Key](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html#oauth2)
 
 ## Services
-The REST web services are developed using Jax-RS with RESTEasy.
+The REST web services are developed using Jax-RS / RESTEasy.
 
-- [RestEasy Documentation](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html)- 
+- [RestEasy Documentation](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html) 
 - [Jax-RS tutorial](https://docs.oracle.com/javaee/7/tutorial/jaxrs.htm)
   
 They are located in the [service](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service) package.
