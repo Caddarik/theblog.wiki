@@ -100,7 +100,15 @@ I define two mapper:
 
 
 ## Tests
+I perform integration test using JUnit.
 
+The tests are in the package [service](https://github.com/Caddarik/theblog/tree/master/src/test/java/fr/caddarik/theblog/service) of the package test.
+
+All test class are suffixed with IT for Integration Test and extends ServiceIT to factorised some code like the generation of the proxies or the user used for authorisation.
+
+I use [Resteasy Proxy Framework](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html#d4e2384) to develop a REST client to test my API. This Framework need interfaces to generate the client proxy. Those interface are in the package [service/resource](https://github.com/Caddarik/theblog/tree/master/src/test/java/fr/caddarik/theblog/service/resource). There is an interface for each Service class.
+
+The tests aren't fully automatized, I have to start the server, deploy the application and run test. To fully automatized the tests, I could use the [Arquillian Framework](http://arquillian.org/).
 
 
 
