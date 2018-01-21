@@ -69,7 +69,12 @@ They are located in the [service](https://github.com/Caddarik/theblog/tree/maste
 
 The configuration file of the services is [ApplicationConfig.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/ApplicationConfig.java).
 
-Services are EJB annotated with `@Stateless`.
+Services are EJB annotated with `@Stateless` plus to be REST service the must be annotated with `@Path`. All services are implemented in public method annotated with : 
+- `@GET`, `@PUT`, `@DELETE` or `@GET` do define the HTTP verb to use
+- an obtional `@Path` to precise the path and define `@PathParam` when needed
+` @Consumes` and/or `@Produces` to define wich format will be use for the exchange. Here I choose to exchange with XML only.
+
+The login en encrypted password are passed in `@HeaderParam`.
 
 The login service is in the [SecurityService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/SecurityService.java). 
 
@@ -80,7 +85,7 @@ The application Exception are in the [service/exeption](https://github.com/Cadda
 
 All custom Exception extends (TheBlogException.java)[https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/TheBlogException.java]. This class defines a `Status status` wich correscpond to a HTTP Status code and an `String errorCode`.
 
-Jax-RS need Exception mapper located in the [service/exeption/mapper](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper) package. To map Exception in Response.
+Jax-RS need Exception mapper located in the [service/exeption/mapper](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper) package. To map Exception in Response. Mappers sould be annotated by `@Provider` and extends `ExceptionMapper`.
 I define two mapper : 
 - [TheBlogExceptionMapper.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper/TheBlogExceptionMapper.java) that will map the custom Exception extending TheBlogExceptionMapper using the `status` and the `errorCode`
 - [ThrowableExceptionMapper.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper/ThrowableExceptionMapper.java) That will map all other exceptions.
