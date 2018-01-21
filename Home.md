@@ -51,17 +51,23 @@ The password are passed encrypte to the service with PBKDF2WithHmacSHA1 algorith
 
 For more security : 
 - The services could be encrypted using SSL [configured in WildFly](https://docs.jboss.org/author/pages/viewpage.action?pageId=66322705)
-- Use a standard authorization framework like OAuth 2 that Resteasy implements with [Resteasy Skeleton Key](https://docs.jboss.org/resteasy/docs/3.0-beta-2/userguide/html/oauth2.html)
- 
-TODO
+- Use a standard authorization framework like OAuth 2 that Resteasy implements with [Resteasy Skeleton Key](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html#oauth2)
 
 ## Services
 The REST web services are developed using Jax-RS with RESTEasy.
+
+- [RestEasy Documentation](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html)- 
+- [Jax-RS tutorial](https://docs.oracle.com/javaee/7/tutorial/jaxrs.htm)
+  
 They are located in the [service](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service) package.
 
 The configuration file of the services is [ApplicationConfig.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/ApplicationConfig.java).
 
-TODO
+Services are EJB annotated with `@Stateless`.
+
+The login service is in the [SecurityService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/SecurityService.java). 
+
+All CRUD service on User and Post are respectively in [UserService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/UserService.java) and [PostService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/PostService.java).
 
 ## Exception
 
