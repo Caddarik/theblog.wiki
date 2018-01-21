@@ -67,7 +67,7 @@ The REST web services are developed using Jax-RS / RESTEasy.
   
 They are located in the [service](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service) package.
 
-The configuration file of the services is [ApplicationConfig.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/ApplicationConfig.java).
+The configuration file of the services is [ApplicationConfig.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/ApplicationConfig.java). This file configure the `@ApplicationPath` for the REST service plus register all the services and exception mapper.
 
 Services are EJB annotated with `@Stateless` plus to be REST service the must be annotated with `@Path`. All services are implemented in public method annotated with : 
 - `@GET`, `@PUT`, `@DELETE` or `@GET` do define the HTTP verb to use
