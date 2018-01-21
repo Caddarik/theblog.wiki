@@ -37,6 +37,8 @@ Class variables are annotated with BeanVal like `@NotNull` or `@Size` but the me
 To access the database I first think about JPA but as no implementation (Hibernate, EclipseLink or OpenJPA) support SQLite, I choose [jOOQ](https://www.jooq.org/) Framework to develop the DAO (Data Access Object).
 The DAO are in the package [dao](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao).
 
+DAO are `@Stateless` EJB.
+
 jOOQ generated code is in [dao/jooq](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/dao/jooq).
 
 For the DAO there is : 
@@ -49,7 +51,7 @@ For searching into the DB I use a good old SQL query but it could be anhanced by
 
 ## Security
 I didn't had the time to do this properly and made an homemade solution.
-In the package [security](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/security), the EJB [AuthorizationChecker.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/security/AuthorizationChecker.java) implements some methods for authorization checking.
+In the package [security](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/security), the `@Stateless` EJB [AuthorizationChecker.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/security/AuthorizationChecker.java) implements some methods for authorization checking.
 
 The password are passed encrypte to the service with PBKDF2WithHmacSHA1 algorithm, but the encryption is up to the client.
 
