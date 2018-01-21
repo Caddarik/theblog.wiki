@@ -44,6 +44,14 @@ For the DAO there is :
 For searching into the DB I use a good old SQL query but it could be anhanced by using a search engine such as [ElasticSearch](https://www.elastic.co/fr/products/elasticsearch).
 
 ## Security
+In the package [security](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/security), the EJB [AuthorizationChecker.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/security/AuthorizationChecker.java) implements some method for authorization checking.
+
+The password are passed encrypte to the service with PBKDF2WithHmacSHA1 algorithm, but the encryption is up to the client.
+
+For more security : 
+- the services could be encrypted using [SSL](https://docs.jboss.org/author/pages/viewpage.action?pageId=66322705)
+- https://stormpath.com/blog/secure-your-rest-api-right-way
+- https://www.owasp.org/index.php/REST_Security_Cheat_Sheet
 
 TODO
 
