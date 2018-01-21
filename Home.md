@@ -56,6 +56,8 @@ For the DAO there is :
 
 For searching into the DB I use a good old SQL query but it could be anhanced by using a search engine such as [ElasticSearch](https://www.elastic.co/fr/products/elasticsearch).
 
+To be able to use JPA/Hibernate to stick with the JavaEE stack, I could change the DB to MySQL, MariaDB or PostgreSQL. If an embeded DB is needed : Apache Derby or H2. As the application deal with XML documents and could easily deal with JSON documents I can use a document DB such as MongoDB (that is also supported by Hibernate).
+
 ## Security
 I didn't had the time to do this properly and made an homemade solution.
 In the package [security](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/security), the `@Stateless` EJB [AuthorizationChecker.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/security/AuthorizationChecker.java) implements some methods for authorization checking.
