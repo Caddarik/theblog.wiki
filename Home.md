@@ -60,10 +60,7 @@ For more security :
 - Use a standard authorization framework like OAuth 2 that Resteasy implements with [Resteasy Skeleton Key](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html#oauth2)
 
 ## Services
-The REST web services are developed using Jax-RS / RESTEasy.
-
-- [RestEasy Documentation](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html) 
-- [Jax-RS tutorial](https://docs.oracle.com/javaee/7/tutorial/jaxrs.htm)
+The REST web services are developed using [Jax-RS](https://docs.oracle.com/javaee/7/tutorial/jaxrs.htm) / [RESTEasy](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html).
   
 They are located in the [service](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service) package.
 
@@ -83,7 +80,7 @@ All CRUD service on User and Post are respectively in [UserService.java](https:/
 ## Exception
 The application Exception are in the [service/exeption](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption) package.
 
-All custom Exception extends (TheBlogException.java)[https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/TheBlogException.java]. This class defines a `Status status` wich correscpond to a HTTP Status code and an `String errorCode`.
+All custom Exception extends [TheBlogException.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/exeption/TheBlogException.java). This class defines a `Status status` wich correscpond to a HTTP Status code and an `String errorCode`.
 
 Jax-RS need Exception mapper located in the [service/exeption/mapper](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption/mapper) package. To map Exception in Response. Mappers sould be annotated by `@Provider` and extends `ExceptionMapper`.
 I define two mapper : 
