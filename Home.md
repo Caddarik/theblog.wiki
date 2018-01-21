@@ -1,6 +1,11 @@
 # TheBlog documentation
 
-theblog is a sample REST API that performed CRUD operation on Data stored in a relational database.
+theblog is a sample REST API in Java that performed CRUD operation on Data stored in a relational database.
+
+I choose to use JavaEE 7 with WildFly application server because it could do the job and that what I know best, I already have WildFly installed on my PC.
+I decide to stick with the JavaEE stack (Jax-RS, EJB, Bean Validation) as long as it possible for 2 reasons : 
+- The JavaEE stack is heavely tested so I will avoid integration problems
+- The JavaEE specs and implementations are provided by the server
 
 ## Java and the Development environment
 For this project I use [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [NetBeans](https://netbeans.org/downloads/) 8.2 IDE.
@@ -23,6 +28,8 @@ the configuration file of logback in [logback.xml](https://github.com/Caddarik/t
 ## Database
 The Data are store in a [SQLite](https://sqlite.org/) 3 database as required by the exercie.
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
+
+
 
 ## Model
 The Data are modelized in Java in the package [model](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/model).
