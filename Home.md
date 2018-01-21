@@ -85,7 +85,7 @@ The login service is in the [SecurityService.java](https://github.com/Caddarik/t
 All CRUD service on User and Post are respectively in [UserService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/UserService.java) and [PostService.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/PostService.java).
 
 ## Cache
-To implement the cache, I use the 
+To implement the cache, I use the [Resteasy Caching Features](http://docs.jboss.org/resteasy/docs/3.0.24.Final/userguide/html_single/index.html#Cache_NoCache_CacheControl) I annotate the service I want to cache with `@Cache(sMaxAge = 5*60)` with the shared cache max age set to 5 minutes.
 
 ## Exception
 The application Exception are in the [service/exeption](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/service/exeption) package.
