@@ -20,8 +20,19 @@ The configurations files of the server are in [WEB-INF](https://github.com/Cadda
 ](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/web.xml) define the context root and a JNDI resource ProjectStage
 
 ## Database
-The Data are store in a [SQLite](https://sqlite.org/) 3 database as required by the exercise.
+The Data are store in a [SQLite](https://sqlite.org/) 3.21.0 database as required by the exercise.
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
+
+I have folowe the [installation tutoial](https://www.tutorialspoint.com/sqlite/sqlite_installation.htm).
+
+    Step 1 − Go to SQLite download page, and download precompiled binaries from Windows section.
+
+    Step 2 − Download sqlite-shell-win32-*.zip and sqlite-dll-win32-*.zip zipped files.
+
+    Step 3 − Create a folder C:\>sqlite and unzip above two zipped files in this folder, which will give you sqlite3.def, sqlite3.dll and sqlite3.exe files.
+
+    Step 4 − Add C:\>sqlite in your PATH environment variable and finally go to the command prompt and issue sqlite3 command, which should display the following result.
+
 
 ## Logging
 I use [SLF4J](https://www.slf4j.org/) / [Logback](https://logback.qos.ch/).
