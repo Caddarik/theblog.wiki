@@ -58,6 +58,14 @@ Then I need to create a Datasource:
                         <xa-datasource-class>org.sqlite.JDBC</xa-datasource-class>
                     </driver>
 
+- In the conf file of WildFly, in the `<subsystem xmlns="urn:jboss:domain:naming:2.0">` element, I add:
+
+            <bindings>
+                <simple name="java:/env/jsf/ProjectStage" value="Development"/>
+            </bindings>
+
+This variable must be set to Development for the Development server, SystemTest for the test server and Production for the production server.
+
 ## Database
 The Data are store in a [SQLite](https://sqlite.org/) 3.21.0 database as required by the exercise.
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
