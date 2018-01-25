@@ -19,6 +19,9 @@ The configurations files of the server are in [WEB-INF](https://github.com/Cadda
 - [jboss-web.xml](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/jboss-web.xml) and [web.xml
 ](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/web.xml) define the context root and a JNDI resource ProjectStage
 
+I folowed the [installation guide](https://docs.jboss.org/author/display/WFLY10/Getting+Started+Guide#GettingStartedGuide-Installation).
+
+
 ## Database
 The Data are store in a [SQLite](https://sqlite.org/) 3.21.0 database as required by the exercise.
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
