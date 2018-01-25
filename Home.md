@@ -70,7 +70,7 @@ This variable must be set to Development for the Development server, SystemTest 
 The Data are store in a [SQLite](https://sqlite.org/) 3.21.0 database as required by the exercise.
 The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
 
-I have folowe the [installation tutoial](https://www.tutorialspoint.com/sqlite/sqlite_installation.htm).
+I folowed the [installation tutoial](https://www.tutorialspoint.com/sqlite/sqlite_installation.htm).
 
 Step 1 − Go to SQLite download page, and download precompiled binaries from Windows section.
 
