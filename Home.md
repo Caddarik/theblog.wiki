@@ -19,15 +19,14 @@ The configurations files of the server are in [WEB-INF](https://github.com/Cadda
 - [jboss-web.xml](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/jboss-web.xml) and [web.xml
 ](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/WEB-INF/web.xml) define the context root and a JNDI resource ProjectStage
 
+## Database
+The Data are store in a [SQLite](https://sqlite.org/) 3 database as required by the exercise.
+The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
 
 ## Logging
 I use [SLF4J](https://www.slf4j.org/) / [Logback](https://logback.qos.ch/).
 I use the Lombok toolbox so I can use `@Slf4j` annotation on classes for facilitate the logging.
 The configuration file of logback in [logback.xml](https://github.com/Caddarik/theblog/blob/master/src/main/resources/logback.xml). This file define a conditional processing to adjust the logging level (TRACE/DEBUG/INFO/WARN/ERROR/FATAL) according to a variable named ProjectStage (Development, UnitTest, SystemTest or Production) so the level of logging adjust automatically.
-
-## Database
-The Data are store in a [SQLite](https://sqlite.org/) 3 database as required by the exercise.
-The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
 
 ## Model
 The Data are modelized in Java in the package [model](https://github.com/Caddarik/theblog/tree/master/src/main/java/fr/caddarik/theblog/model).
