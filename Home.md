@@ -21,6 +21,23 @@ The configurations files of the server are in [WEB-INF](https://github.com/Cadda
 
 I folowed the [installation guide](https://docs.jboss.org/author/display/WFLY10/Getting+Started+Guide#GettingStartedGuide-Installation).
 
+I make the SQLite Driver a module of WildFly.
+- I create a folder : [WILDFLY_HOME]\modules\system\layers\base\org\sqlite\main
+- I copy the jar of the JDBC Driver : sqlite-jdbc-3.21.0.jar in this folder.
+- I create a module.xml file in this folder containing: 
+    <?xml version="1.0" encoding="UTF-8"?>
+    <module xmlns="urn:jboss:module:1.3" name="org.sqlite">
+
+        <resources>
+            <resource-root path="sqlite-jdbc-3.21.0.jar"/>
+        </resources>
+        <dependencies>
+            <module name="javax.api"/>
+            <module name="javax.transaction.api"/>
+            <module name="javax.servlet.api" optional="true"/>
+        </dependencies>
+    </module>
+
 
 ## Database
 The Data are store in a [SQLite](https://sqlite.org/) 3.21.0 database as required by the exercise.
