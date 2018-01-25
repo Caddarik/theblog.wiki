@@ -38,6 +38,23 @@ I make the SQLite Driver a module of WildFly.
         </dependencies>
     </module>
 
+Then I need to create a Datasource: 
+- I add the datasource in the conf file of WildFly (standalone.xml or other) in the `<datasources>` element: 
+                <datasource jta="true" jndi-name="java:jboss/datasources/BlogDS" pool-name="BlogDS" enabled="true" use-ccm="false">
+                    <connection-url>jdbc:sqlite:D:\sqlitedb\blog.db</connection-url>
+                    <driver-class>org.sqlite.JDBC</driver-class>
+                    <driver>sqlite</driver>
+                    <pool>
+                        <min-pool-size>1</min-pool-size>
+                        <initial-pool-size>1</initial-pool-size>
+                        <max-pool-size>20</max-pool-size>
+                    </pool>
+                </datasource>
+
+- I add the driver in the conf file of WildFly in the `<drivers>` element: 
+                    <driver name="sqlite" module="org.sqlite">
+                        <xa-datasource-class>org.sqlite.JDBC</xa-datasource-class>
+                    </driver>
 
 ## Database
 The Data are store in a [SQLite](https://sqlite.org/) 3.21.0 database as required by the exercise.
