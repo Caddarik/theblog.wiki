@@ -170,7 +170,7 @@ The tests aren't fully automatized, I have to start the server, deploy the appli
 ## Documentation
 To validate the XML Files I generate XSD form Java classes annotated classes with the [schemagen](https://docs.oracle.com/javase/tutorial/jaxb/intro/j2schema.html) command. I put the XSD in [schema.xsd](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/xsd/schema.xsd) in the webapp folder so client could download it.
 
-There is still the documentation of the REST API to do. So I search a tool that could generate this doc from the JavaDoc and the Jax-RS and JAXB annotations. It seems that [enunciate](http://enunciate.webcohesion.com/) could do the job but I didn't had the time to try.
+There is still the documentation of the REST API to do. So I search a tool that could generate this doc from the JavaDoc and the Jax-RS and JAXB annotations. It seems that [Enunciate](http://enunciate.webcohesion.com/) could do the job but I didn't had the time to try.
 
 
 
