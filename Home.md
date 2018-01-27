@@ -68,7 +68,7 @@ This variable must be set to Development for the Development server, SystemTest 
 
 ## Database
 The Data are store in a [SQLite](https://sqlite.org/) 3.21.0 database as required by the exercise.
-The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/scripts.sql).
+The scripts to create the database is in  [scripts.sql](https://github.com/Caddarik/theblog/blob/master/src/main/resources/sql/scripts.sql).
 
 I folowed the [installation tutoial](https://www.tutorialspoint.com/sqlite/sqlite_installation.htm).
 
