@@ -167,7 +167,8 @@ I use [Resteasy Proxy Framework](http://docs.jboss.org/resteasy/docs/3.0.24.Fina
 
 The tests aren't fully automatized, I have to start the server, deploy the application and run test. To fully automatize the tests, I could use the [Arquillian Framework](http://arquillian.org/).
 
-
+## Documentation
+To validate the XML Files I generate XSD form Java classes annotated classes with the [schemagen](https://docs.oracle.com/javase/tutorial/jaxb/intro/j2schema.html) command. I put the XSD in [schema.xsd](https://github.com/Caddarik/theblog/blob/master/src/main/webapp/xsd/schema.xsd) in the webapp folder so client could download it.
 
 
 
