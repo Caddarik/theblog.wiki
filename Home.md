@@ -132,7 +132,7 @@ They are located in the [service](https://github.com/Caddarik/theblog/tree/maste
 The configuration file of the services is [ApplicationConfig.java](https://github.com/Caddarik/theblog/blob/master/src/main/java/fr/caddarik/theblog/service/ApplicationConfig.java). This file configure the `@ApplicationPath` for the REST service plus register all the services and exception mapper.
 
 Services are EJB annotated with `@Stateless` plus to be REST service the must be annotated with `@Path`. All services are implemented in public method annotated with: 
-- `@GET`, `@PUT`, `@DELETE` or `@GET` do define the HTTP verb to use
+- `@GET`, `@PUT`, `@DELETE` or `@POST` do define the HTTP verb to use
 - an optional `@Path` to precise the path and define `@PathParam` when needed
 - ` @Consumes` and/or `@Produces` to define which format will be use for the exchange data. Here I choose to exchange with XML only.
 
